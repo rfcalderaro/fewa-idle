@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797937780|4830401959';
+const CACHE_VERSION = '1797971016|1374744567';
 /** @type {string} */
 const CACHE_PREFIX = 'Fewa Idle-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
